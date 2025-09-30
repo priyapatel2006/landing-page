@@ -6,11 +6,11 @@ function toggleFaq(element) {
     answer.classList.toggle('hidden');
 
     if (answer.classList.contains('hidden')) {
-        icon.src = '/icons/add.svg';
+        icon.src = './icons/add.svg';
         faqItem.classList.remove('bg-white');
         faqItem.classList.add('bg-accent');
     } else {
-        icon.src = '/icons/minus.svg';
+        icon.src = './icons/minus.svg';
         faqItem.classList.remove('bg-accent');
         faqItem.classList.add('bg-white');
     }
