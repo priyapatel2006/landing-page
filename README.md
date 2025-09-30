@@ -4,7 +4,7 @@ A modern, responsive landing page for a business consulting company built with H
 
 ## Live Preview
 
-[View Live Demo](https://your-username.github.io/landing-page/)
+[View Live Demo](https://priyapatel2006.github.io/landing-page/)
 
 ## Features
 
@@ -49,7 +49,7 @@ A modern, responsive landing page for a business consulting company built with H
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/landing-page.git
+   git clone https://github.com/priyapatel2006/landing-page.git
    cd landing-page
    ```
 
